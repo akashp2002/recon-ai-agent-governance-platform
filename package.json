@@ -1,0 +1,29 @@
+{
+  "name": "recon-ai",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "npm run build -w @recon/core && npm run build -w @recon/mcp-server && npm run build -w @recon/web",
+    "test": "npm test -w @recon/core && npm test -w @recon/mcp-server",
+    "dev:api": "npm run dev:api -w @recon/mcp-server",
+    "dev:web": "npm run dev -w @recon/web",
+    "dev": "concurrently --kill-others-on-fail -n api,web -c cyan,magenta \"npm run dev:api\" \"npm run dev:web\"",
+    "mcp": "npm run start:mcp -w @recon/mcp-server",
+    "demo:mcp": "npm run demo:mcp -w @recon/mcp-server",
+    "typecheck": "npm run typecheck -w @recon/core && npm run typecheck -w @recon/mcp-server && npm run typecheck -w @recon/web"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "concurrently": "^9.1.2",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.5"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

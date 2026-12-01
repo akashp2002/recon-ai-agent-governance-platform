@@ -1,0 +1,29 @@
+{
+  "name": "@recon/mcp-server",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./dist/stdio.js",
+  "bin": {
+    "recon-mcp": "./dist/stdio.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "start:mcp": "node ./dist/stdio.js",
+    "demo:mcp": "node ./dist/demo-cli.js",
+    "dev:api": "tsx ./src/api.ts",
+    "start:api": "node ./dist/api.js",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "@recon/core": "0.1.0",
+    "dotenv": "^16.4.7",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.5"
+  }
+}
