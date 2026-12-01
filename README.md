@@ -2,6 +2,8 @@
 
 Recon is an MCP-exposed LLM control harness that connects everyday AI coding assistants (Claude Code, Cursor, Claude Desktop) to how Northwind actually works—catching policy violations before they ship, surfacing company goals and live on-call ownership, and coaching engineers to think through risk rather than blindly handing over shortcuts.
 
+> **Demo Video:** [Watch the Recon walkthrough & live Maya Friday release demo](https://drive.google.com/drive/folders/1ukBDqRigRwTsIA4u35aX5fmpuCJzP2dT?usp=drive_link)
+
 ---
 
 ## 1. The Idea: Controlling an LLM vs. Writing a Better Prompt
